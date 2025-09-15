@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "TN_GASTRO_New",
+  "display": "standalone",
+  "name": "TN_GASTRO_New",
+  "short_name": "TN_GASTRO_New",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
